@@ -140,18 +140,18 @@ The barrier is built on the signed-quadratic rotor model and enforced in continu
 
 If you use this code or build on the paper, please cite:
 
-> G. Silano, "Readiness Barrier Functions: Forward-Invariant Control Authority for Overactuated Multirotor Allocation," *IEEE Robotics and Automation Letters*, vol. XX, no. X, pp. XXXX–XXXX, MONTH YEAR, doi: 10.1109/LRA.YYYY.XXXXXXX.
+> G. Silano, "Readiness Barrier Functions: Forward-Invariant Control Authority for Overactuated Multirotor Allocation," *IEEE Robotics and Automation Letters*, vol. 12, no. 2, pp. 1537-1544, February 2027, doi: 10.1109/LRA.2026.3761651.
 
 ```bibtex
 @article{Silano2026RAL,
   author  = {Silano, Giuseppe},
   title   = {Readiness Barrier Functions: Forward-Invariant Control Authority for Overactuated Multirotor Allocation},
   journal = {IEEE Robotics and Automation Letters},
-  year    = {YYYY},
-  volume  = {XX},
-  number  = {X},
-  pages   = {XXXX--XXXX},
-  doi     = {10.1109/LRA.YYYY.XXXXXXX}
+  year    = {2027},
+  volume  = {12},
+  number  = {2},
+  pages   = {1537--1544},
+  doi     = {10.1109/LRA.2026.3761651}
 }
 ```
 
